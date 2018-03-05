@@ -1,4 +1,6 @@
-# Installation
+# Installation et Mise à jour
+
+## Installation
 
 - Vérifier que qu'une version supérieure à 7.1.3 de PHP est installé : `php -v`
 - Installer [composer](https://getcomposer.org/download/)
@@ -14,3 +16,9 @@
     + Artisan : `php artisan serve` et aller sur http://localhost:8000
     + Wamp : aller directement sur le dossier `public` de l'installation via Wamp
 - Ça part !
+
+
+## Mise à jour
+
+- Mettre à jour les packages avec `composer install`
+- Relancer les migrations avec `php artisan migrate:fresh --seed`
