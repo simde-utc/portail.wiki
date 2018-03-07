@@ -52,4 +52,4 @@ Les autres méthodes de `AuthService` peuvent aussi être ré-implémentée, not
 
 Dans `app/Models/Auth`
 
-Doit contenir un timestamp `last_login_at`
+Doit contenir les informations nécessaires à la connexion via le système spécifique, une clé étrangère vers l'utilisateur lié et un timestamp `last_login_at`
