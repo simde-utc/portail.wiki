@@ -24,6 +24,7 @@ Situé dans `app/Services/Auth/AuthService.php`, il s'agit d'une classe abstrait
 
 Les méthodes `abstract` doivent être héritées et modifiées par le service fils, elles sont décrites dans la section suivante.
 Ses méthodes sont :
+- public function logout(Request $request) {
 
 
 ## Service d'authentification parent
@@ -32,3 +33,8 @@ Les méthodes et attributs à hériter sont :
 - `public function showLoginForm()`
 - `abstract function login(Request $request)`
 
+## Table et Model
+
+Dans `app/Models/Auth`
+
+Doit contenir un timestamp `last_login_at`
