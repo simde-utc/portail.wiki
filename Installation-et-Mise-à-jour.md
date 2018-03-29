@@ -20,5 +20,5 @@
 
 ## Mise à jour
 
-- Mettre à jour les packages avec `composer install`
+- Mettre à jour les packages avec `composer update` et `composer install`
 - Relancer les migrations avec `php artisan migrate:fresh --seed`
