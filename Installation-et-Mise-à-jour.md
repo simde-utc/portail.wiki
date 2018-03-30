@@ -12,6 +12,7 @@
 - Créer la base de données `portail` à la mano
 - Lancer la commande suivante : `php artisan migrate:fresh`
 - Pour populer la BDD : `php artisan db:seed`
+- Pour générer la documentation de l'api : `php artisan api:generate --routePrefi="api/*"`
 - Lancer l'application via :
     + Artisan : `php artisan serve` et aller sur http://localhost:8000
     + Wamp : aller directement sur le dossier `public` de l'installation via Wamp
