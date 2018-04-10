@@ -66,10 +66,15 @@ Les actions sont hiérarchisées. Chaque scope supérieur permet aussi les scope
         * **remove**:  supprimer une donnée
     + **get** :  récupération des informations en lecture seule
 
+#### Utiliser les scopes sur les routes du portail
+
+##### Dans Laravel
+
+##### Avec mon Client
 
 ## Spécifier ses tokens dans une requête
 
-Sous Insomnia ou Postman
+### Sous Insomnia ou Postman
 
 - Grant type : Authorization Code
 - Authorization url: https://assos.utc.fr/oauth/authorize
@@ -77,3 +82,5 @@ Sous Insomnia ou Postman
 - Client ID : l'ID de votre asso
 - Client secret : la clé de votre asso
 - Redirect url : l'adresse pour récupérer le code du token
+
+### Par du code
