@@ -4,6 +4,7 @@
 - [Documentation de l'API](./Documentation)
 - [OAuth](./Oauth)
 - [Controllers](./Controllers)
+    + [Controllers](./GroupController)
 - [Models](./Models)
 - [Services](./Services)
     + [Authentification](./Authentification)
