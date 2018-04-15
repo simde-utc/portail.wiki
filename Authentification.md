@@ -1,5 +1,3 @@
-# Authentification
-
 Le système d'authentification est modulaire.
 Chaque type d'authentification est décrit dans `config/auth.php`, dans le tableau `services`.
 
