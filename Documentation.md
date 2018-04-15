@@ -1,4 +1,3 @@
-# Documentation de l'API
 Une documentation automatique de l'API a été mise en place.
 Elle doit ne pas être suivie par git, et donc être générée à chaque fois.
 
